@@ -113,6 +113,11 @@ Add an entry to `data/resources.json`, then mirror it in
 
 `featured` is optional — set it for Marino's picks.
 
+## License
+
+Viewing and using the resources is welcome. The code, design and dataset
+are **not** open for reuse or redistribution — see [LICENSE](LICENSE).
+
 ## Sharing
 
 Found something useful? Share this project with a designer friend.
