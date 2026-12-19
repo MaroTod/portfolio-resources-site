@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local tooling / deploy state
+.vercel
+node_modules/
+.env
+.env.*
+!.env.example

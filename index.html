@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saved, with taste — Marino's design &amp; tech resources for designers</title>
+<meta name="description" content="Marino is sharing the design and tech resources he saved on Instagram to help other designers: AI taste, AI agents, UX/UI, portfolio advice, tools, coding and inspiration — with credit to every original author.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f1e7;--paper2:#efe7d8;--ink:#16130e;--muted:#6b6252;--line:#d8cdb6;--accent:#d63c14;--card:#fffdf7;--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Inter",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+header{padding:clamp(48px,9vw,104px) 0 40px;border-bottom:2px solid var(--ink)}
+.kicker{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.kicker b{color:var(--accent)}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(52px,10vw,124px);line-height:.94;letter-spacing:-.02em;margin:28px 0 0}
+h1 em{font-style:italic;color:var(--accent)}
+.subtitle{font-family:var(--serif);font-style:italic;font-size:clamp(20px,3vw,28px);margin:22px 0 0;color:#3d372c}
+.lede{max-width:680px;font-size:clamp(17px,2.2vw,21px);margin:26px 0 0}
+.coverage{max-width:680px;color:var(--muted);font-size:14px;margin:16px 0 0}
+.stats{display:flex;flex-wrap:wrap;margin-top:44px;border-top:1px solid var(--line)}
+.stat{padding:16px 28px 4px 0;margin-right:28px}
+.stat .n{font-family:var(--serif);font-size:40px;line-height:1}
+.stat .l{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.toolbar{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line);padding:14px 0}
+.toolbar .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button,.sortbtn{font:inherit;font-size:14px;font-weight:500;padding:8px 16px;border:1px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;transition:background .15s,color .15s}
+.filters button:hover,.sortbtn:hover{background:var(--paper2)}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.filters button .c{opacity:.55;font-size:12px;margin-left:6px}
+.search{margin-left:auto;position:relative}
+.search input{font:inherit;font-size:15px;padding:9px 38px 9px 16px;border:1px solid var(--ink);border-radius:999px;background:var(--card);color:var(--ink);width:min(300px,72vw)}
+.search input::placeholder{color:var(--muted)}
+.search kbd{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;background:var(--paper)}
+main{padding:36px 0 80px}
+.resultline{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+@media (max-width:420px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--ink);padding:22px 22px 18px;display:flex;flex-direction:column;gap:10px}
+.card.ai-taste{border-top-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.tag{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.card.ai-taste .tag{color:var(--accent)}
+.pick{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);white-space:nowrap}
+.card h2{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.2;letter-spacing:-.01em;margin:0}
+.card p{margin:0;color:#3d372c;font-size:15px}
+.meta{font-size:13px;color:var(--muted)}
+.meta .author{color:var(--ink);font-weight:600}
+.ext{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.ext a{font-size:12.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--paper);word-break:break-all}
+.ext a:hover{border-color:var(--accent);color:var(--accent)}
+.open{margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.open a{font-weight:600;font-size:14px;text-decoration:none}
+.open a:hover{color:var(--accent)}
+.more{display:block;margin:36px auto 0;font:inherit;font-size:15px;font-weight:600;padding:12px 28px;border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--paper);cursor:pointer}
+.more:hover{background:var(--accent);border-color:var(--accent)}
+.empty{border:1px dashed var(--line);padding:56px 24px;text-align:center}
+.empty .big{font-family:var(--serif);font-size:30px;font-style:italic}
+.empty button{font:inherit;margin-top:16px;padding:9px 20px;border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--paper);cursor:pointer}
+footer{border-top:2px solid var(--ink);padding:36px 0 56px;color:var(--muted);font-size:14px}
+footer .sig{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker"><span>Marino's Instagram saves</span><span><b>Design</b> + <b>tech</b></span><span>For designers, with love</span></div>
+    <h1>Saved,<br>with <em>taste.</em></h1>
+    <p class="subtitle">A designer's saved folder, opened up to help other designers.</p>
+    <p class="lede">Hi, I'm Marino. For years I've been saving design and tech posts on Instagram — AI taste, agents, UX/UI, portfolio advice, tools, coding. Instead of letting them sit in a private folder, I'm <strong>sharing them here so other designers can use them too</strong>. Every card credits its original author and links back to their post. Explore, save what helps you, and pass it on.</p>
+    <p class="coverage" id="coverage"></p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+<div class="toolbar">
+  <div class="wrap">
+    <nav class="filters" id="filters" aria-label="Filter by category"></nav>
+    <button class="sortbtn" id="sort" type="button" aria-label="Toggle sort order">Newest first ↓</button>
+    <div class="search">
+      <label class="sr" for="q">Search resources</label>
+      <input id="q" type="search" placeholder="Search author, tool, keyword…" autocomplete="off">
+      <kbd aria-hidden="true">/</kbd>
+    </div>
+  </div>
+</div>
+<main>
+  <div class="wrap">
+    <p class="resultline" id="resultline" aria-live="polite"></p>
+    <section class="grid" id="grid" aria-label="Resources"></section>
+    <div class="empty" id="empty" hidden>
+      <div class="big">Nothing saved matches that.</div>
+      <p>Try a tool name — Figma, Claude, Webflow — or clear the search.</p>
+      <button id="clear" type="button">Show everything</button>
+    </div>
+    <button class="more" id="more" type="button" hidden>Show more</button>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="sig">Agents don't have taste. You do — now go help someone else build theirs.</p>
+    <p>Curated from Marino's own Instagram saved items, design &amp; tech only. All posts belong to their authors, who are credited on every card; this page only links to them. Found something useful? Share this page with a designer friend.</p>
+  </div>
+</footer>
+<script src="data/resources.js"></script>
+<script>
+const CATS=[["all","All"],["ai-taste","AI Taste"],["ai-agents","AI & Agents"],["design-ux","Design & UX"],["portfolio-career","Portfolio & Career"],["tools-resources","Tools & Resources"],["coding-web","Coding & Web"],["product-business","Product & Business"],["inspiration-visual","Inspiration & Visual"],["picks","★ Marino's picks"]];
+const CAT_LABEL=Object.fromEntries(CATS);
+const DATA=window.RESOURCES||[];
+const PAGE=60;
+let active="all",shown=PAGE,newest=true;
+const grid=document.getElementById("grid"),filtersEl=document.getElementById("filters"),qEl=document.getElementById("q"),
+resultline=document.getElementById("resultline"),emptyEl=document.getElementById("empty"),
+moreBtn=document.getElementById("more"),sortBtn=document.getElementById("sort");
+const counts={};
+DATA.forEach(d=>{counts[d.category]=(counts[d.category]||0)+1;if(d.featured)counts.picks=(counts.picks||0)+1;});
+counts.all=DATA.length;
+document.getElementById("coverage").textContent=DATA.length.toLocaleString("en-GB")+" design & tech resources, sorted into categories. ★ Marino's picks are the hand-curated portfolio + AI-taste set this project started with.";
+document.getElementById("stats").innerHTML=[["all","Resources"],["ai-taste","AI Taste"],["design-ux","Design & UX"],["ai-agents","AI & Agents"],["picks","Marino's picks"]].map(([k,label])=>`<div class="stat"><div class="n">${(counts[k]||0).toLocaleString("en-GB")}</div><div class="l">${label}</div></div>`).join("");
+filtersEl.innerHTML=CATS.map(([k,label])=>`<button type="button" data-cat="${k}" aria-pressed="${k===active}">${label}<span class="c">${(counts[k]||0).toLocaleString("en-GB")}</span></button>`).join("");
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function fmtDate(iso){if(!iso)return"";const d=new Date(iso+"T00:00:00");return isNaN(d)?iso:d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});}
+function filtered(){
+  const q=qEl.value.trim().toLowerCase();
+  const items=DATA.filter(d=>(active==="all"||(active==="picks"?d.featured:d.category===active))&&(!q||(d.author+" "+d.title+" "+d.summary+" "+(d.keywords||"")+" "+(CAT_LABEL[d.category]||"")).toLowerCase().includes(q)));
+  items.sort((a,b)=>newest?(b.date||"").localeCompare(a.date||""):(a.date||"").localeCompare(b.date||""));
+  return items;
+}
+function card(d){
+  return `<article class="card ${esc(d.category)}">
+    <div class="top"><span class="tag">${esc(CAT_LABEL[d.category]||d.category)}</span>${d.featured?'<span class="pick">★ Pick</span>':""}</div>
+    <h2>${esc(d.title)}</h2>
+    ${d.summary?`<p>${esc(d.summary)}</p>`:""}
+    ${d.external&&d.external.length?`<div class="ext">${d.external.map(e=>`<a href="${esc(e.href)}" target="_blank" rel="noopener noreferrer">${esc(e.label)} ↗</a>`).join("")}</div>`:""}
+    <div class="meta">by <span class="author">@${esc(d.author)}</span>${d.date?" · "+fmtDate(d.date):""}</div>
+    <div class="open"><a href="${esc(d.instagram)}" target="_blank" rel="noopener noreferrer">Open original post on Instagram ↗</a></div>
+  </article>`;
+}
+function render(reset){
+  if(reset)shown=PAGE;
+  const items=filtered(),q=qEl.value.trim();
+  resultline.textContent="Showing "+Math.min(shown,items.length).toLocaleString("en-GB")+" of "+items.length.toLocaleString("en-GB")+(items.length===1?" resource":" resources")+(active!=="all"?" in "+CAT_LABEL[active]:"")+(q?" matching “"+q+"”":"");
+  emptyEl.hidden=items.length>0;
+  grid.innerHTML=items.slice(0,shown).map(card).join("");
+  moreBtn.hidden=shown>=items.length;
+  if(!moreBtn.hidden)moreBtn.textContent="Show more ("+(items.length-shown).toLocaleString("en-GB")+" left)";
+}
+filtersEl.addEventListener("click",e=>{const b=e.target.closest("button[data-cat]");if(!b)return;active=b.dataset.cat;filtersEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));render(true);});
+let debounce;
+qEl.addEventListener("input",()=>{clearTimeout(debounce);debounce=setTimeout(()=>render(true),120);});
+moreBtn.addEventListener("click",()=>{shown+=PAGE;render(false);});
+sortBtn.addEventListener("click",()=>{newest=!newest;sortBtn.textContent=newest?"Newest first ↓":"Oldest first ↑";render(true);});
+document.getElementById("clear").addEventListener("click",()=>{qEl.value="";active="all";filtersEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.cat==="all")));render(true);qEl.focus();});
+document.addEventListener("keydown",e=>{
+  if(e.key==="/"&&document.activeElement!==qEl){e.preventDefault();qEl.focus();}
+  if(e.key==="Escape"&&document.activeElement===qEl){qEl.value="";render(true);}
+});
+render(true);
+</script>
+</body>
+</html>
